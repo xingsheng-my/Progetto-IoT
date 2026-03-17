@@ -12,8 +12,8 @@ from datetime import datetime
 BASE_DIR = "/home/sheng/Progetto"
 PATH_VOLTI = os.path.join(BASE_DIR, "Volti")
 PATH_LOG = os.path.join(BASE_DIR, "accessi.log")
-TOKEN = '8756052362:AAG9xZDkjeQyBeRfCNT6gE7e9GVEgPqgvsw'
-MY_CHAT_ID = 8449698275
+TOKEN = ''
+MY_CHAT_ID = 
 
 # --- INIZIALIZZAZIONE HARDWARE (RIPRISTINATA) ---
 # active_high=False + initial_value=True garantisce LED spento e porta chiusa all'avvio
